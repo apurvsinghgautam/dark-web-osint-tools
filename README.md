@@ -62,3 +62,5 @@
 * Robin - [https://github.com/apurvsinghgautam/robin](https://github.com/apurvsinghgautam/robin)
   
 * DeepDarkCTI - [https://github.com/fastfire/deepdarkCTI](https://github.com/fastfire/deepdarkCTI)
+
+* Dark Radar (infostealer log and dark web leak search, free masked summary and API) - [https://investigation.darkradar.com/investigate](https://investigation.darkradar.com/investigate)
